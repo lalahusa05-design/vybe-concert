@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="VYBE - Temukan konser favoritmu dan pesan tiket dengan mudah.">
+  <title>VYBE — Feel The Live</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <a class="brand" href="index.html">
+      <span class="brand-mark">V</span> VYBE<span class="brand-dot">.</span>
+    </a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Buka navigasi">☰</button>
+
+    <nav class="nav-links" id="navLinks">
+      <a class="active" href="index.html">Beranda</a>
+      <a href="events.html">Jelajahi</a>
+      <a href="schedule.html">Jadwal</a>
+      <a href="booking.html" class="nav-cta">Pesan Tiket <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+
+    <section class="hero">
+      <div class="hero-image"></div>
+      <div class="hero-overlay"></div>
+
+      <div class="hero-content">
+        <p class="eyebrow">
+          <span class="live-dot"></span>
+          THE SOUND OF YOUR NIGHT
+        </p>
+
+        <h1>Make your<br><span>night</span> unforgettable.</h1>
+
+        <p class="hero-copy">
+          Temukan konser yang kamu tunggu. Rasakan musiknya,
+          nikmati momennya, dan buat cerita yang tidak terlupakan.
+        </p>
+
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="events.html">
+            Jelajahi Konser <span>↗</span>
+          </a>
+
+          <a class="text-link" href="schedule.html">
+            Lihat jadwal <span>→</span>
+          </a>
+        </div>
+
+        <div class="hero-meta">
+          <div>
+            <strong>12+</strong>
+            <small>Upcoming events</small>
+          </div>
+
+          <div>
+            <strong>Live</strong>
+            <small>Music experience</small>
+          </div>
+
+          <div>
+            <strong>2026</strong>
+            <small>Your next memory</small>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-tag">
+        <span>✳</span>
+        <div>
+          <b>LIVE LOUD.</b>
+          <small>FEEL EVERYTHING.</small>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">DON'T MISS THE MOMENT</p>
+          <h2>Featured <span>events.</span></h2>
+        </div>
+
+        <a class="text-link" href="events.html">
+          Lihat semua konser <span>→</span>
+        </a>
+      </div>
+
+      <div class="event-grid" id="featuredEvents"></div>
+    </section>
+
+    <section class="promo-band container">
+      <div>
+        <p class="eyebrow">YOUR MUSIC. YOUR PEOPLE.</p>
+        <h2>One stage.<br><span>Millions of feelings.</span></h2>
+        <p>
+          Jangan cuma dengarkan ceritanya.
+          Jadilah bagian dari pengalaman live berikutnya.
+        </p>
+      </div>
+
+      <a class="btn btn-light" href="events.html">
+        Temukan konsermu <span>↗</span>
+      </a>
+
+      <div class="promo-orb"></div>
+    </section>
+
+    <section class="section container faq-section">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">NEED TO KNOW?</p>
+          <h2>Good to <span>know.</span></h2>
+        </div>
+      </div>
+
+      <div class="faq-list">
+
+        <article class="faq-item">
+          <button class="faq-question">
+            Bagaimana cara memesan tiket?
+            <span>＋</span>
+          </button>
+
+          <div class="faq-answer">
+            <p>
+              Pilih konser, tentukan kategori dan jumlah tiket,
+              lalu isi data pemesan pada halaman pemesanan.
+              Pesanan akan tersimpan di browser kamu.
+            </p>
+          </div>
+        </article>
+
+        <article class="faq-item">
+          <button class="faq-question">
+            Apakah data pesanan tersimpan?
+            <span>＋</span>
+          </button>
+
+          <div class="faq-answer">
+            <p>
+              Ya. Website demo ini menggunakan LocalStorage browser
+              untuk menyimpan pesanan pada perangkat yang sedang digunakan.
+            </p>
+          </div>
+        </article>
+
+        <article class="faq-item">
+          <button class="faq-question">
+            Apakah tiket ini sudah bisa digunakan masuk konser?
+            <span>＋</span>
+          </button>
+
+          <div class="faq-answer">
+            <p>
+              Website ini merupakan simulasi project akademik.
+              E-ticket yang ditampilkan adalah bukti pemesanan demo,
+              bukan tiket resmi acara.
+            </p>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <a class="brand" href="index.html">
+      <span class="brand-mark">V</span> VYBE<span class="brand-dot">.</span>
+    </a>
+
+    <p>Feel the music. Keep the memory.</p>
+    <small>© 2026 VYBE Concert Experience · Academic Project</small>
+  </footer>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="script.js"></script>
+
+</body>
+</html>

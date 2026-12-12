@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jelajahi Konser — VYBE</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <a class="brand" href="index.html">
+      <span class="brand-mark">V</span> VYBE<span class="brand-dot">.</span>
+    </a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Buka navigasi">☰</button>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="index.html">Beranda</a>
+      <a class="active" href="events.html">Jelajahi</a>
+      <a href="schedule.html">Jadwal</a>
+      <a href="booking.html" class="nav-cta">Pesan Tiket <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main class="page-main container">
+
+    <section class="page-intro">
+      <p class="eyebrow">FIND YOUR NEXT SHOW</p>
+      <h1>Discover the <span>sound.</span></h1>
+      <p>
+        Pilih panggung berikutnya.
+        Temukan pengalaman musik yang paling cocok denganmu.
+      </p>
+    </section>
+
+    <section class="filter-panel">
+
+      <label class="search-box">
+        <span>⌕</span>
+        <input
+          type="search"
+          id="eventSearch"
+          placeholder="Cari nama konser atau lokasi..."
+        >
+      </label>
+
+      <select id="genreFilter" aria-label="Filter genre">
+        <option value="all">Semua genre</option>
+        <option value="Pop">Pop</option>
+        <option value="Rock">Rock</option>
+        <option value="Indie">Indie</option>
+        <option value="EDM">EDM</option>
+      </select>
+
+      <select id="sortFilter" aria-label="Urutkan konser">
+        <option value="default">Urutkan: pilihan</option>
+        <option value="price-low">Harga terendah</option>
+        <option value="price-high">Harga tertinggi</option>
+      </select>
+
+    </section>
+
+    <p class="result-count" id="resultCount"></p>
+
+    <div class="event-grid event-grid-large" id="allEvents"></div>
+
+    <div class="empty-state hidden" id="emptyState">
+      <span>♫</span>
+      <h3>Konser belum ditemukan</h3>
+      <p>Coba kata kunci atau kategori lainnya.</p>
+    </div>
+
+  </main>
+
+  <footer class="footer">
+    <a class="brand" href="index.html">
+      <span class="brand-mark">V</span> VYBE<span class="brand-dot">.</span>
+    </a>
+
+    <p>Feel the music. Keep the memory.</p>
+    <small>© 2026 VYBE Concert Experience · Academic Project</small>
+  </footer>
+
+  <script src="script.js"></script>
+
+</body>
+</html>

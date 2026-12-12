@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pemesanan Tiket — VYBE</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <a class="brand" href="index.html">
+      <span class="brand-mark">V</span> VYBE<span class="brand-dot">.</span>
+    </a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Buka navigasi">☰</button>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="index.html">Beranda</a>
+      <a href="events.html">Jelajahi</a>
+      <a href="schedule.html">Jadwal</a>
+      <a class="active nav-cta" href="booking.html">
+        Pesan Tiket <span>↗</span>
+      </a>
+    </nav>
+  </header>
+
+  <main class="page-main container">
+
+    <section class="page-intro">
+      <p class="eyebrow">SECURE YOUR SPOT</p>
+      <h1>Book your <span>moment.</span></h1>
+      <p>
+        Lengkapi data di bawah ini untuk membuat
+        pesanan tiket konser.
+      </p>
+    </section>
+
+    <div class="booking-layout">
+
+      <form class="booking-form" id="bookingForm" novalidate>
+
+        <div class="form-heading">
+          <span>01</span>
+          <div>
+            <h2>Detail pemesan</h2>
+            <p>Masukkan informasi yang benar.</p>
+          </div>
+        </div>
+
+        <div class="form-grid">
+
+          <label>
+            Nama lengkap
+            <input
+              type="text"
+              id="buyerName"
+              placeholder="Nama sesuai identitas"
+              required
+              minlength="3"
+            >
+            <small class="error" id="nameError"></small>
+          </label>
+
+          <label>
+            Email aktif
+            <input
+              type="email"
+              id="buyerEmail"
+              placeholder="nama@email.com"
+              required
+            >
+            <small class="error" id="emailError"></small>
+          </label>
+
+          <label>
+            Nomor telepon
+            <input
+              type="tel"
+              id="buyerPhone"
+              placeholder="08xxxxxxxxxx"
+              required
+              pattern="[0-9]{10,13}"
+            >
+            <small class="error" id="phoneError"></small>
+          </label>
+
+          <label>
+            Pilih konser
+            <select id="eventSelect" required>
+              <option value="">Pilih acara</option>
+            </select>
+            <small class="error" id="eventError"></small>
+          </label>
+
+          <label>
+            Kategori tiket
+            <select id="ticketCategory" required>
+              <option value="Regular">Regular — Rp150.000</option>
+              <option value="Festival">Festival — Rp275.000</option>
+              <option value="VIP">VIP — Rp450.000</option>
+            </select>
+          </label>
+
+          <label>
+            Jumlah tiket
+            <input
+              type="number"
+              id="ticketQty"
+              min="1"
+              max="6"
+              value="1"
+              required
+            >
+            <small class="error" id="qtyError"></small>
+          </label>
+
+        </div>
+
+        <div class="form-note">
+          Maksimal 6 tiket dalam satu kali pemesanan.
+        </div>
+
+        <button class="btn btn-primary btn-full" type="submit">
+          Buat Pesanan <span>↗</span>
+        </button>
+
+      </form>
+
+      <aside class="order-summary">
+
+        <p class="eyebrow">ORDER SUMMARY</p>
+        <h2>Ringkasan <span>pesanan.</span></h2>
+
+        <div class="summary-event" id="summaryEvent">
+          <div class="summary-placeholder">♫</div>
+
+          <div>
+            <b id="summaryName">Pilih konser</b>
+            <small id="summaryDate">
+              Informasi acara akan tampil di sini
+            </small>
+          </div>
+        </div>
+
+        <div class="summary-line">
+          <span>Kategori</span>
+          <b id="summaryCategory">Regular</b>
+        </div>
+
+        <div class="summary-line">
+          <span>Harga tiket</span>
+          <b id="summaryPrice">Rp150.000</b>
+        </div>
+
+        <div class="summary-line">
+          <span>Jumlah</span>
+          <b id="summaryQty">1 tiket</b>
+        </div>
+
+        <div class="summary-total">
+          <span>Total pembayaran</span>
+          <strong id="summaryTotal">Rp150.000</strong>
+        </div>
+
+        <p class="summary-foot">
+          * Simulasi pemesanan untuk project UAS.
+          Tidak ada pembayaran sungguhan.
+        </p>
+
+      </aside>
+
+    </div>
+
+    <section class="ticket-result hidden" id="ticketResult" aria-live="polite"></section>
+
+    <section class="saved-orders">
+
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">YOUR ACTIVITY</p>
+          <h2>Pesanan <span>tersimpan.</span></h2>
+        </div>
+
+        <button class="btn btn-outline btn-small" id="clearOrders" type="button">
+          Hapus riwayat
+        </button>
+      </div>
+
+      <div id="orderHistory" class="order-history"></div>
+
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <a class="brand" href="index.html">
+      <span class="brand-mark">V</span> VYBE<span class="brand-dot">.</span>
+    </a>
+
+    <p>Feel the music. Keep the memory.</p>
+    <small>© 2026 VYBE Concert Experience · Academic Project</small>
+  </footer>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="script.js"></script>
+
+</body>
+</html>
